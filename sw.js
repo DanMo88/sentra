@@ -1,6 +1,6 @@
-// Sentra service worker v7 · HTML network-first · css/js stale-while-revalidate · audio/fonts/images cache-on-demand
-const V = 'sentra-v7', MEDIA = 'sentra-media-v1';
-const SHELL = ['./', 'index.html', 'css/styles.css?v=7', 'js/app.js?v=7', 'js/data.js?v=7', 'js/audio.js?v=7', 'js/reading.js?v=7', 'js/reading-data.js?v=7', 'css/reading.css?v=7', 'js/install.js?v=7', 'manifest.webmanifest',
+// Sentra service worker v8 · HTML network-first · css/js stale-while-revalidate · audio/fonts/images cache-on-demand
+const V = 'sentra-v8', MEDIA = 'sentra-media-v1';
+const SHELL = ['./', 'index.html', 'css/styles.css?v=8', 'js/app.js?v=8', 'js/data.js?v=8', 'js/audio.js?v=8', 'js/reading.js?v=8', 'js/reading-data.js?v=8', 'css/reading.css?v=8', 'js/install.js?v=8', 'manifest.webmanifest',
   'fonts/Vazirmatn-Regular.woff2', 'fonts/Vazirmatn-Bold.woff2', 'fonts/Vazirmatn-Black.woff2', 'fonts/Fredoka-Bold.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'images/shir-o-khorshid.svg', 'images/us.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
