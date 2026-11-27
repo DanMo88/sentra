@@ -1,0 +1,13 @@
+# At the Hospital | زبان پزشکی
+The patient was admitted with severe chest pain. | بیمار با درد شدید قفسهٔ سینه بستری شد.
+Her blood pressure is dangerously high. | فشار خون او به‌طور خطرناکی بالاست.
+The doctor ordered a series of blood tests. | پزشک چند آزمایش خون تجویز کرد.
+He is allergic to penicillin, so avoid prescribing it. | او به پنی‌سیلین حساسیت دارد، پس آن را تجویز نکنید.
+The nurse checks his temperature every two hours. | پرستار هر دو ساعت تب او را اندازه می~گیرد.
+The surgery went well, and she is recovering in bed. | جراحی خوب پیش رفت و او در بستر در حال بهبود است.
+Take two tablets after meals, three times a day. | بعد از غذا، سه بار در روز، دو قرص بخورید.
+The symptoms include fever, fatigue, and a persistent cough. | علائم شامل تب، خستگی و سرفهٔ مداوم است.
+The X-ray revealed a small fracture in his wrist. | عکس رادیولوژی یک شکستگی کوچک در مچ او نشان داد.
+You should avoid heavy lifting for six weeks. | تا شش هفته از بلند کردن اجسام سنگین پرهیز کنید.
+The side effects are usually mild and temporary. | عوارض جانبی معمولاً خفیف و موقتی است.
+Clear communication can make a real difference in medicine. | ارتباط روشن در پزشکی تفاوت واقعی ایجاد می~کند.
