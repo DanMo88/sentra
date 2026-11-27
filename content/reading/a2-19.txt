@@ -1,0 +1,12 @@
+# A Phone Call | یک تماس تلفنی
+Hello, this is Sara speaking. | الو، من سارا هستم.
+Can I speak to Mr. Brown, please? | می‌توانم با آقای براون صحبت کنم؟
+I'm sorry, he's not here right now. | متأسفم، او همین الان این‌جا نیست.
+Can I take a message? | می‌توانم پیامی بگیرم؟
+Yes, please tell him that I called about the meeting. | بله، لطفاً به او بگویید دربارهٔ جلسه تماس گرفتم.
+Could you spell your name, please? | لطفاً اسمتان را هجی کنید؟
+Of course. It's S-A-R-A, Sara Miller. | حتماً. س-ا-ر-ا، سارا میلر.
+Please ask him to call me back later. | لطفاً از او بخواهید بعداً با من تماس بگیرد.
+I will tell him as soon as he comes back. | به‌محض اینکه برگشت، به او می‌گویم.
+Is there a good time to call him tomorrow? | فردا چه ساعتی برای تماس با او خوب است؟
+Thank you. Goodbye! | ممنون. خداحافظ!

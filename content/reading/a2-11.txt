@@ -1,0 +1,12 @@
+# Dinner Out | شام بیرون
+A table for two, please. | یک میز دو نفره، لطفاً.
+The waiter brings us the menu and some water. | گارسون منو و کمی آب برایمان می‌آورد.
+Are you ready to order? | آمادهٔ سفارش دادن هستید؟
+What do you recommend? | چه چیزی پیشنهاد می‌کنید؟
+The fish is very good today. | ماهی امروز خیلی خوب است.
+I'll have the fish, and my friend will have a burger and fries. | من ماهی می‌خورم و دوستم یک همبرگر با سیب‌زمینی سرخ‌کرده.
+Can we have some more bread, please? | می‌شود کمی نان بیشتر بیاورید؟
+The food is delicious, and the service is great. | غذا خوشمزه است و سرویس عالی است.
+The waiter asks us if we want a dessert. | گارسون می‌پرسد دسر می‌خواهیم یا نه.
+We share a piece of chocolate cake with two spoons. | یک تکه کیک شکلاتی را با دو قاشق با هم می‌خوریم.
+Could we have the bill, please? | لطفاً صورت‌حساب را بیاورید؟

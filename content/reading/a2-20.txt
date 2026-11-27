@@ -1,0 +1,12 @@
+# A Tiny Kitchen | یک آشپزخانهٔ کوچک
+I need some help in the kitchen. | در آشپزخانه به کمی کمک نیاز دارم.
+Do you have any brothers or sisters? | برادر یا خواهری داری؟
+There's some cake in the fridge. | کمی کیک در یخچال هست.
+We don't have any eggs, so we can't bake bread. | تخم‌مرغ نداریم، برای همین نمی‌توانیم نان بپزیم.
+Would you like some tea? | کمی چای می‌خواهی؟
+Is there any sugar left? | شکری باقی مانده؟
+There isn't any, but there's some honey. | هیچ شکری نیست، اما کمی عسل هست.
+I'll go to the store and buy some milk and some flour. | به مغازه می‌روم و کمی شیر و کمی آرد می‌خرم.
+We need some butter, too, and a few tomatoes. | کمی کره و چند گوجه هم لازم داریم.
+Are there any bags in the closet? | توی کمد کیسه‌ای هست؟
+Do you need anything else? | چیز دیگری لازم داری؟
