@@ -1,6 +1,6 @@
 // Sentra service worker v4 · HTML network-first · css/js stale-while-revalidate · audio/fonts/images cache-on-demand
-const V = 'sentra-v4', MEDIA = 'sentra-media-v1';
-const SHELL = ['./', 'index.html', 'css/styles.css?v=4', 'js/app.js?v=4', 'js/data.js?v=4', 'js/audio.js?v=4', 'js/install.js?v=4', 'manifest.webmanifest',
+const V = 'sentra-v5', MEDIA = 'sentra-media-v1';
+const SHELL = ['./', 'index.html', 'css/styles.css?v=4', 'js/app.js?v=4', 'js/data.js?v=4', 'js/audio.js?v=4', 'js/reading.js?v=1', 'js/reading-data.js?v=1', 'css/reading.css?v=1', 'js/install.js?v=4', 'manifest.webmanifest',
   'fonts/Vazirmatn-Regular.woff2', 'fonts/Vazirmatn-Bold.woff2', 'fonts/Vazirmatn-Black.woff2', 'fonts/Fredoka-Bold.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'images/shir-o-khorshid.svg', 'images/us.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
@@ -10,6 +10,12 @@ self.addEventListener('activate', e => { e.waitUntil(caches.keys()
 self.addEventListener('fetch', e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
+  /* reading texts: <audio>/Range requests go straight to the network (Safari); the blob fetch() is cached in full */
+  if (/\/reading\//.test(url.pathname)) {
+    if (req.destination === 'audio' || req.destination === 'video' || req.headers.has('range')) return;
+    e.respondWith(caches.match(url.origin + url.pathname).then(hit => hit || fetch(req).then(r => { if (r.ok && r.status === 200) { const cp = r.clone(); caches.open(MEDIA).then(c => c.put(url.origin + url.pathname, cp)); } return r; })));
+    return;
+  }
   if (/\/(audio|images|fonts|icons)\//.test(url.pathname)) {
     e.respondWith(caches.match(url.origin + url.pathname).then(hit => hit || fetch(req).then(r => { if (r.ok && r.status === 200) { const cp = r.clone(); caches.open(MEDIA).then(c => c.put(url.origin + url.pathname, cp)); } return r; })));
   } else if (req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('.html')) {

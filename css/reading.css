@@ -1,0 +1,28 @@
+/* Sentra reading texts (new) — only used by js/reading.js and the "متن درس" button */
+.rd-open { flex: none; display: flex; align-items: center; justify-content: center; gap: 8px; height: clamp(36px, 5.6dvh, 46px); border-radius: 14px; background: #FFF3D6; border: 1.5px solid #EBCB7A; color: var(--brown); text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.rd-open .ic { font-size: 1.1rem; } .rd-open b { font-size: clamp(.8rem, 2dvh, .92rem); } .rd-open .sub { color: var(--mut); font-size: clamp(.68rem, 1.7dvh, .78rem); }
+.rd { position: relative; }
+.rd-title { flex: none; display: flex; flex-direction: column; align-items: center; line-height: 1.35; text-align: center; }
+.rd-title b { font-family: Fredoka, var(--fa); font-size: clamp(1rem, 2.7dvh, 1.25rem); color: var(--brown); }
+.rd-title span { font-size: clamp(.72rem, 1.8dvh, .84rem); color: var(--mut); }
+.rd-text { flex: 1 1 0; min-height: 0; overflow-y: auto; padding: clamp(10px, 1.8dvh, 16px) 14px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.rd-en { direction: ltr; text-align: left; font-size: clamp(16px, 2.25dvh, 19px); line-height: 1.95; color: var(--ink); }
+.rd-en .sn, .rd-all .sf { padding: 2px 5px; margin: 0 -1px; border-radius: 9px; border: 2px solid transparent; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background .2s, border-color .2s; cursor: pointer; }
+.rd-en .sn.cur, .rd-all .sf.cur { background: #FFE9A8; border-color: var(--gold); color: #3B2A08; font-weight: 500; }
+.rd-fa { flex: none; height: clamp(70px, 12.5dvh, 120px); overflow-y: auto; display: flex; padding: 10px 14px; background: #FBF6EA; scrollbar-width: thin; }
+.rd-fa .rd-one { margin: auto; text-align: center; font-weight: 700; font-size: clamp(1rem, 2.5dvh, 1.2rem); line-height: 1.8; color: var(--brown); animation: rdfade .25s ease; }
+.rd-fa .rd-all { font-size: clamp(.9rem, 2.1dvh, 1.02rem); line-height: 2; color: var(--ink); margin: auto 0; }
+.rd-fa .rd-all .sf { cursor: default; }
+.rd-fa.off { background: transparent; box-shadow: none; border-style: dashed; }
+.rd-fa .rd-hid { margin: auto; color: var(--mut); font-size: .82rem; text-align: center; }
+@keyframes rdfade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.rd-seek { flex: none; display: flex; align-items: center; gap: 8px; direction: ltr; }
+.rd-seek .tm { font-size: .72rem; color: var(--mut); min-width: 34px; text-align: center; font-variant-numeric: tabular-nums; }
+.rd-seek input { flex: 1; accent-color: var(--coral); height: 20px; }
+.rd-opts { flex: none; display: flex; gap: 8px; }
+.chip { flex: 1; min-height: clamp(30px, 4.6dvh, 38px); border-radius: 99px; background: #fff; border: 1.5px solid var(--line); font-weight: 700; font-size: clamp(.72rem, 1.8dvh, .82rem); color: var(--mut); padding: 0 8px; white-space: nowrap; }
+.rd-tap { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(255, 252, 245, .92); border-radius: 16px; }
+.rd-tap[hidden] { display: none; }
+.rd-tap span { width: 72px; height: 72px; border-radius: 50%; background: var(--coral); color: #fff; display: grid; place-items: center; font-size: 2rem; box-shadow: 0 4px 0 #C9552E; }
+.rd-tap b { color: var(--brown); }
+@media (prefers-reduced-motion: reduce) { .rd-fa .rd-one { animation: none; } .rd-en .sn { transition: none; } }

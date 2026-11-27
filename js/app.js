@@ -109,6 +109,7 @@
     $app.innerHTML = header(`درس ${fd(l.num)} <span class="dot">●</span> <span class="blue">${esc(l.fa)}</span>`, { back: true, pill: `<span class="pill en">${l.level}</span>` }) +
       `<main class="body"><div id="pg"></div><section class="card scard" id="sc"></section>
         <div class="ctrls"><button class="btn btn-line" data-prev>→ قبلی</button><button class="btn btn-coral main" data-pp>⏸ توقف</button><button class="btn btn-line" data-next>بعدی ←</button></div>
+        ${window.SentraReading && window.SentraReading.has(l.id) ? `<a class="rd-open" href="#/reading/${l.id}" data-reading><span class="ic">📖</span><b>متن درس با ترجمه</b><span class="sub">با صدای آهسته</span></a>` : ''}
         <div class="modes">${MODES.map(m => `<button class="mode ${m.c}" data-mode="${m.id}"><span class="ic">${m.ic}</span><b>${m.fa}</b></button>`).join('')}</div></main>`;
     bindBack('#/level/' + l.level);
     const sc = $app.querySelector('#sc'), pg = $app.querySelector('#pg'), pp = $app.querySelector('[data-pp]');
@@ -490,6 +491,7 @@
     if (h[0] === 'level') level(h[1]);
     else if (h[0] === 'lesson') lesson(h[1]);
     else if (h[0] === 'mode' && MODE_FN[h[2]]) { const l = h[1] === 'bm' ? null : (lessonById(h[1]) || LESSONS[0]); MODE_FN[h[2]](l, listFor(h[1]), +h[3] || 0); }
+    else if (h[0] === 'reading' && window.SentraReading) window.SentraReading.open(h[1], { $app, header, bindBack, go, toast, lessonById, keepAwake });
     else if (h[0] === 'test') placement();
     else if (h[0] === 'bookmarks') bookmarks();
     else home();
