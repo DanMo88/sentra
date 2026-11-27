@@ -1,0 +1,12 @@
+# At the Bank | در بانک
+I'd like to open a bank account, please. | لطفاً می‌خواهم یک حساب بانکی باز کنم.
+Do you have a valid ID and proof of address? | کارت شناسایی معتبر و مدرک آدرس دارید؟
+Yes, here is my passport and my rental contract. | بله، این پاسپورت و قرارداد اجاره‌ام است.
+How much does it cost to send money abroad? | ارسال پول به خارج چه‌قدر هزینه دارد؟
+The fee is fifteen dollars, and it takes two days. | کارمزدش پانزده دلار است و دو روز طول می‌کشد.
+I also need to withdraw some cash from the machine. | همچنین باید کمی پول نقد از دستگاه بردارم.
+Last week, my card was declined at the supermarket. | هفتهٔ پیش کارتم در سوپرمارکت رد شد.
+That happens when the limit is reached. | وقتی سقف مجاز پر شود این اتفاق می‌افتد.
+I will increase your daily limit today. | امروز سقف روزانه‌تان را بالا می‌برم.
+Tomorrow, I will set up an online account so I can pay my bills quickly. | فردا یک حساب آنلاین باز می‌کنم تا بتوانم قبض‌هایم را سریع پرداخت کنم.
+Thank you, you've been very helpful. | ممنون، خیلی کمک کردید.
