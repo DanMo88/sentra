@@ -1,0 +1,12 @@
+# Writing a Formal Letter | نوشتن نامهٔ رسمی
+Dear Sir or Madam, I am writing to inquire about the position advertised on your website. | جناب آقا یا سرکار خانم، برای پرس‌وجو دربارهٔ موقعیت شغلی‌ای که در وب‌سایت شما آگهی شده نامه می‌نویسم.
+I have enclosed my résumé and a letter of recommendation from my former employer. | رزومه و یک توصیه‌نامه از کارفرمای قبلی‌ام را پیوست کرده‌ام.
+I am writing to complain about the service I received at your branch last Tuesday. | برای شکایت از خدماتی که روز سه‌شنبهٔ گذشته در شعبهٔ شما دریافت کردم نامه می‌نویسم.
+I was kept waiting for over an hour, and no one offered an explanation. | بیش از یک ساعت منتظر ماندم و کسی توضیحی نداد.
+I would like to request a full refund, as the product was clearly defective. | درخواست بازپرداخت کامل دارم، چون محصول آشکارا معیوب بود.
+I look forward to hearing from you at your earliest convenience. | امیدوارم در اولین فرصت از شما خبر بگیرم.
+Should you require any further information, I would be happy to provide it. | اگر به اطلاعات بیشتری نیاز داشتید، با کمال میل ارائه می‌کنم.
+I would be grateful if you could confirm receipt of this letter. | سپاسگزار می‌شوم اگر دریافت این نامه را تأیید کنید.
+Thank you in advance for your time and consideration. | پیشاپیش از وقت و توجه شما سپاسگزارم.
+A polite tone is far more effective than an angry one. | لحن مؤدبانه خیلی مؤثرتر از لحن عصبانی است.
+Yours faithfully, Ali Rezaei. | با احترام، علی رضایی.

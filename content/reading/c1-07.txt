@@ -1,0 +1,13 @@
+# A Study on Sleep | پژوهشی دربارهٔ خواب
+This study examines the effects of sleep on memory in university students. | این پژوهش تأثیر خواب بر حافظهٔ دانشجویان را بررسی می‌کند.
+The findings suggest a strong correlation between the two variables. | یافته‌ها نشان‌دهندهٔ همبستگی قوی میان این دو متغیر هستند.
+Previous research has largely ignored this issue, focusing instead on adults. | پژوهش‌های پیشین عمدتاً این مسئله را نادیده گرفته و به‌جای آن روی بزرگسالان تمرکز کرده‌اند.
+Participants who slept eight hours performed significantly better on the recall test. | شرکت‌کنندگانی که هشت ساعت خوابیدند در آزمون یادآوری به‌طور چشمگیری بهتر عمل کردند.
+However, it would be premature to draw definitive conclusions from a small sample. | با این حال، نتیجه‌گیری قطعی از یک نمونهٔ کوچک زودرس خواهد بود.
+The data were collected over a period of six months under controlled conditions. | داده‌ها طی شش ماه و در شرایط کنترل‌شده جمع‌آوری شدند.
+It is worth noting that several factors may have influenced the results. | شایان ذکر است که چند عامل ممکن است بر نتایج اثر گذاشته باشند.
+Further studies are needed to determine whether these effects persist over time. | برای تعیین این‌که این اثرها در طول زمان ادامه دارند یا نه، پژوهش‌های بیشتری لازم است.
+Nevertheless, the implications for education are considerable. | با این حال، پیامدهای آن برای آموزش قابل‌توجه است.
+Schools might reconsider their early start times in light of these results. | مدارس شاید با توجه به این نتایج دربارهٔ ساعت شروع زود کلاس‌ها بازنگری کنند.
+The authors acknowledge that their conclusions are tentative and invite other scholars to challenge them with fresh evidence. | نویسندگان می‌پذیرند که نتیجه‌گیری‌شان آزمایشی است و از دیگر پژوهشگران دعوت می‌کنند با شواهد تازه آن را به چالش بکشند.
+In conclusion, rest is not a luxury but a prerequisite for learning. | در نتیجه، استراحت یک تجمل نیست، بلکه پیش‌شرط یادگیری است.
