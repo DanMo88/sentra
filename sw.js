@@ -1,6 +1,6 @@
-// Sentra service worker v4 · HTML network-first · css/js stale-while-revalidate · audio/fonts/images cache-on-demand
+// Sentra service worker v5 · HTML network-first · css/js stale-while-revalidate · audio/fonts/images cache-on-demand
 const V = 'sentra-v5', MEDIA = 'sentra-media-v1';
-const SHELL = ['./', 'index.html', 'css/styles.css?v=4', 'js/app.js?v=4', 'js/data.js?v=4', 'js/audio.js?v=4', 'js/reading.js?v=1', 'js/reading-data.js?v=1', 'css/reading.css?v=1', 'js/install.js?v=4', 'manifest.webmanifest',
+const SHELL = ['./', 'index.html', 'css/styles.css?v=5', 'js/app.js?v=5', 'js/data.js?v=5', 'js/audio.js?v=5', 'js/reading.js?v=5', 'js/reading-data.js?v=5', 'css/reading.css?v=5', 'js/install.js?v=5', 'manifest.webmanifest',
   'fonts/Vazirmatn-Regular.woff2', 'fonts/Vazirmatn-Bold.woff2', 'fonts/Vazirmatn-Black.woff2', 'fonts/Fredoka-Bold.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'images/shir-o-khorshid.svg', 'images/us.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
@@ -16,7 +16,13 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.match(url.origin + url.pathname).then(hit => hit || fetch(req).then(r => { if (r.ok && r.status === 200) { const cp = r.clone(); caches.open(MEDIA).then(c => c.put(url.origin + url.pathname, cp)); } return r; })));
     return;
   }
-  if (/\/(audio|images|fonts|icons)\//.test(url.pathname)) {
+  if (/\/audio\//.test(url.pathname)) {
+    /* Safari <audio> sends Range (often bytes=0-1); a cached 200 is silent on iOS, so let the network answer those */
+    if (req.destination === 'audio' || req.destination === 'video' || req.headers.has('range')) return;
+    e.respondWith(caches.match(url.origin + url.pathname).then(hit => hit || fetch(req).then(r => { if (r.ok && r.status === 200) { const cp = r.clone(); caches.open(MEDIA).then(c => c.put(url.origin + url.pathname, cp)); } return r; })));
+    return;
+  }
+  if (/\/(images|fonts|icons)\//.test(url.pathname)) {
     e.respondWith(caches.match(url.origin + url.pathname).then(hit => hit || fetch(req).then(r => { if (r.ok && r.status === 200) { const cp = r.clone(); caches.open(MEDIA).then(c => c.put(url.origin + url.pathname, cp)); } return r; })));
   } else if (req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('.html')) {
     e.respondWith(fetch(req).then(r => { if (r.ok) { const cp = r.clone(); caches.open(V).then(c => c.put(req, cp)); } return r; })

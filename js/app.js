@@ -491,7 +491,7 @@
     if (h[0] === 'level') level(h[1]);
     else if (h[0] === 'lesson') lesson(h[1]);
     else if (h[0] === 'mode' && MODE_FN[h[2]]) { const l = h[1] === 'bm' ? null : (lessonById(h[1]) || LESSONS[0]); MODE_FN[h[2]](l, listFor(h[1]), +h[3] || 0); }
-    else if (h[0] === 'reading' && window.SentraReading) window.SentraReading.open(h[1], { $app, header, bindBack, go, toast, lessonById, keepAwake });
+    else if (h[0] === 'reading' && window.SentraReading) window.SentraReading.open(h[1], { $app, header, bindBack, go, toast, lessonById, keepAwake, nextReading: id => { const k = LESSONS.findIndex(x => x.id === id); const n = LESSONS[k + 1]; return n && window.SentraReading.has(n.id) ? n.id : null; } });
     else if (h[0] === 'test') placement();
     else if (h[0] === 'bookmarks') bookmarks();
     else home();

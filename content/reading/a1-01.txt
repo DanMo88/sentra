@@ -1,0 +1,11 @@
+# Hello, Neighbor! | سلام، همسایه!
+Hello, good morning! | سلام، صبح بخیر!
+My name is Reza, and I am new here. | اسم من رضاست و تازه به این‌جا آمده‌ام.
+I am from Iran, and I live in this building now. | من اهل ایرانم و حالا در این ساختمان زندگی می‌کنم.
+What's your name? | اسم شما چیست؟
+Oh, your name is Emma? Nice to meet you! | اوه، اسم شما اِماست؟ از آشنایی با شما خوشحالم!
+How are you today? | امروز حالتان چطور است؟
+I'm fine, thank you. | من خوبم، ممنون.
+Sorry, my English is not very good. | ببخشید، انگلیسی من خیلی خوب نیست.
+Please speak more slowly. | لطفاً آهسته‌تر صحبت کنید.
+Thank you, and have a nice day! | ممنونم، روز خوبی داشته باشید!

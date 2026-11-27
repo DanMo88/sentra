@@ -1,0 +1,10 @@
+# At the Front Door | دمِ در خانه
+Ding-dong! Is someone at the door? | دینگ‌دانگ! کسی دمِ در است؟
+Hi! Are you Mrs. Brown? | سلام! شما خانم براون هستید؟
+Yes, I am. Are you my new neighbor? | بله، هستم. شما همسایهٔ جدید من هستید؟
+Yes, I am Ali. Is this your cat? | بله، من علی هستم. این گربهٔ شماست؟
+Oh, yes! Is she in your house? | اوه، بله! او در خانهٔ شماست؟
+Yes, she is in my kitchen. | بله، او در آشپزخانهٔ من است.
+Is she hungry? | گرسنه است؟
+Yes, she is very hungry! | بله، خیلی گرسنه است!
+Are you free now? Come in, please. | الان وقت دارید؟ لطفاً بفرمایید داخل.
